@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_1011950_business.user" name="x_1011950_business.user">6ae24b9a83c47210b565c070ceaad3eb</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2025-09-20 06:59:04</sys_created_on>
+        <sys_id>62e24b9a83c47210b565c070ceaad3ee</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>6ae24b9a83c47210b565c070ceaad3eb</sys_name>
+        <sys_package display_value="Business License Permit" source="x_1011950_business">87b2cf1a83c47210b565c070ceaad30a</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Business License Permit">87b2cf1a83c47210b565c070ceaad30a</sys_scope>
+        <sys_update_name>sys_embedded_help_role_62e24b9a83c47210b565c070ceaad3ee</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2025-09-20 06:59:04</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
